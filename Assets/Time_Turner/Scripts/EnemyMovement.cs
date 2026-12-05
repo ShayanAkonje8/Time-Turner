@@ -22,7 +22,7 @@ public class EnemyMovement : MonoBehaviour
     }
 
     // Update is called once per frame
-    void FixecdUpdate()
+    void FixedUpdate()
     {
         UpdateTargetDirection();
         RotateTowardsTarget();
@@ -43,7 +43,7 @@ public class EnemyMovement : MonoBehaviour
 
     private void RotateTowardsTarget()
     {
-        if (_targetDirection == 0)
+        if (_targetDirection == Vector2.zero)
         {
             return;
         }
