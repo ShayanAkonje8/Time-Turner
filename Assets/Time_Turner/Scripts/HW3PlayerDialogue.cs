@@ -3,20 +3,18 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class PDialogue : MonoBehaviour
+public class HW3PlayerDialogue : MonoBehaviour
 {
     public List<string> dialogue = new List<string>();
     private bool canSpeak = false;
     private bool isSpeaking = false;
-    private GameObject _talkPanel;
-    private TextMeshProUGUI _talkText;
+    public GameObject _talkPanel;
+    public TextMeshProUGUI _talkText;
     private int _talkIndex = 0;
 
     private void Start()
     {
-        _talkText = GameObject.Find(HW3Structs.GameObjects.talkText).GetComponent<TextMeshProUGUI>();
-
-        _talkPanel = GameObject.Find(HW3Structs.GameObjects.talkPanel);
+       
         _talkPanel.SetActive(false);
     }
 

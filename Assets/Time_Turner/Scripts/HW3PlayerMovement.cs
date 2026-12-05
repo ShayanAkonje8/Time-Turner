@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class PMovement : MonoBehaviour
+public class HW3PlayerMovement : MonoBehaviour
 {
     private Rigidbody2D _rigRigidbody2D;
-    private PDialogue _hw3PlayerDialogue;
+    private HW3PlayerDialogue _hw3PlayerDialogue;
     private float _xVelocity = 0f;
     private float _yVelocity = 0f;
     public float speed = 3;
@@ -15,7 +15,7 @@ public class PMovement : MonoBehaviour
     void Start()
     {
         _rigRigidbody2D = GetComponent<Rigidbody2D>();
-        _hw3PlayerDialogue = GetComponent<PDialogue>();    
+        _hw3PlayerDialogue = GetComponent<HW3PlayerDialogue>();    
     }
 
     // Update is called once per frame
