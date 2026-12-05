@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class HW3PlayerAnimator : MonoBehaviour
+public class PAnimator : MonoBehaviour
 {
     private Animator _animator;
     private Rigidbody2D _rigidbody2D;

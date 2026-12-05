@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class HW3PlayerDialogue : MonoBehaviour
+public class PDialogue : MonoBehaviour
 {
     public List<string> dialogue = new List<string>();
     private bool canSpeak = false;

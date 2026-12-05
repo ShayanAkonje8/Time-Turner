@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class HW3PlayerMovement : MonoBehaviour
+public class PMovement : MonoBehaviour
 {
     private Rigidbody2D _rigRigidbody2D;
     private HW3PlayerDialogue _hw3PlayerDialogue;
