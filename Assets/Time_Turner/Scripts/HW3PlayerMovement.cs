@@ -30,15 +30,6 @@ public class HW3PlayerMovement : MonoBehaviour
         {
             _xVelocity = Input.GetAxis(HW3Structs.Input.horizontal);
             _yVelocity = Input.GetAxis(HW3Structs.Input.vertical);
-            
-            if (_xVelocity != 0)
-            {
-                Vector2 scale = transform.localScale;
-
-                scale.x = _xVelocity > 0 ? -4 : 4;
-
-                transform.localScale = scale;
-            }
         }
 
         
