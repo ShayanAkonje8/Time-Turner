@@ -228,7 +228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4724343360113471642, guid: e03c7c77321e481419722e23bf5ff7b1, type: 3}
       propertyPath: m_Name
-      value: Ellijah
+      value: Elijah
       objectReference: {fileID: 0}
     - target: {fileID: 7771733696936710570, guid: e03c7c77321e481419722e23bf5ff7b1, type: 3}
       propertyPath: m_LocalScale.x
@@ -25364,8 +25364,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 521ce41c0d0f34444a7bb7b9fec6ae22, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemyPrefab: {fileID: 4240294873092180973, guid: fcc3973929a2811429ff1e55ea8983ab, type: 3}
-  enemySprite: {fileID: -1818438196, guid: c09ab244d5b32d342a41340f5434c666, type: 3}
+  enemyPrefab: {fileID: 4608367207210772762, guid: bc6eac7a3b95fae428a5a2605058b417, type: 3}
+  enemySprite: {fileID: -1922147440, guid: 99fd492bf6a25394f9cf0e0433e535b4, type: 3}
   spawnPoints:
   - {fileID: 1871741366}
   - {fileID: 759651586}
