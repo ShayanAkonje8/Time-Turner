@@ -6,7 +6,7 @@ using UnityEngine;
 public class PMovement : MonoBehaviour
 {
     private Rigidbody2D _rigRigidbody2D;
-    private HW3PlayerDialogue _hw3PlayerDialogue;
+    private PDialogue _hw3PlayerDialogue;
     private float _xVelocity = 0f;
     private float _yVelocity = 0f;
     public float speed = 3;
@@ -15,7 +15,7 @@ public class PMovement : MonoBehaviour
     void Start()
     {
         _rigRigidbody2D = GetComponent<Rigidbody2D>();
-        _hw3PlayerDialogue = GetComponent<HW3PlayerDialogue>();    
+        _hw3PlayerDialogue = GetComponent<PDialogue>();    
     }
 
     // Update is called once per frame

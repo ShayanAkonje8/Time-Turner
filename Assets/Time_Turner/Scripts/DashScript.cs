@@ -9,7 +9,7 @@ public class DashScript : MonoBehaviour
     [SerializeField] private float doubleTapWindow = 0.3f;
 
     private Rigidbody2D _rigidbody2D;
-    private HW3PlayerDialogue _playerDialogue;
+    private PDialogue _playerDialogue;
     private Coroutine _dashCoroutine;
 
     private Vector2 _lastMoveDirection = Vector2.right;
@@ -17,10 +17,12 @@ public class DashScript : MonoBehaviour
     private float _lastSpacePressTime = float.NegativeInfinity;
     private bool _isDashing;
 
+
+
     private void Start()
     {
         _rigidbody2D = GetComponent<Rigidbody2D>();
-        _playerDialogue = GetComponent<HW3PlayerDialogue>();
+        _playerDialogue = GetComponent<PDialogue>();
     }
 
     private void Update()
